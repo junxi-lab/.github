@@ -1,36 +1,54 @@
-# Junxi Lab
+![Learning shouldn't depend on where you're born.](assets/banner.png)
 
-**Open-source AI learning tools, agent skills, and evidence-first study workflows.**
+# Hi, I’m Junxi.
 
-> *"Generation is no longer the bottleneck in AI tutoring—verifying real mastery is."*
+[中文](README.zh-CN.md) · [StudyStack](https://github.com/junxi-lab/study-stack) · [My story on X](https://x.com/Junxi_lab/status/2134583974383038507)
 
----
+I’m a student from China. **I build tools I wish every student had.**
 
-## Featured Project
+I can practice English with an AI tutor and try physics experiments at my desk. What if someone who can’t afford a tutor or get into a lab could use the same tools? That’s why I’m starting to share what I use to study.
 
-### [`study-stack`](https://github.com/junxi-lab/study-stack)
-An anti-fluency-illusion AI learning operating system built for both **independent self-learners** and **K-12 parents / tutors** (compatible with Claude Code, Codex, Cursor, and Antigravity):
+## [StudyStack](https://github.com/junxi-lab/study-stack) · Open source
 
-- **Single Hub Router (`/study-mode`)** — keeps leaf skills and pedagogical principles out of default context until routed, and copies playbook steps verbatim into the active task list (`skip: <reason>`).
-- **Four Anti-Fluency Engines** — 3-minute visual micro-probes (`micro-probe`), First-Break 3-way triage (`diagnose-work`), offline interactive micro-lessons with Step-0 predict-before-reveal gates & boundary-breaking slider labs (`micro-lesson`), and dual-track `0–5` mastery graduation (`study-finish`).
-- **Trust Pyramid Validators** — zero-dependency Python standard-library linters (`check_vault.py`, `build_lecture.py`, `check_svg.py`, `check_cards.py`, `print_lecture.py`, `build_board.py`) that enforce WIP caps, rest days, blank student answer pads, and anti-spoiler invariants mechanically.
-- **Bilingual Guides** — [English README](https://github.com/junxi-lab/study-stack/blob/main/README.md) · [中文说明](https://github.com/junxi-lab/study-stack/blob/main/README.zh-CN.md) · [Human Guide](https://github.com/junxi-lab/study-stack/blob/main/docs/guide/README.md) · [中文使用指南](https://github.com/junxi-lab/study-stack/blob/main/docs/guide/README.zh-CN.md).
+Once, an AI tutor asked me to connect the center of a circle to the point of tangency. It sounded like a hint. But choosing that line was the part I wanted to figure out myself.
 
----
+StudyStack is a set of AI skills I use to practice on my own. Here’s a small example of how I want a lesson to work.
 
-## Our Design Principles
+**Try it first.** The line through P touches the circle at D. The radius is 6 and OP is 10. How long is PD?
 
-1. **Evidence over exposure** — watching a smooth AI explanation creates an illusion of competence; only unhinted, delayed transfer counts.
-2. **Validators over giant prompts** — when an AI tutoring error repeats, encode the fix in schemas, templates, and deterministic scripts instead of pasting longer text rules.
-3. **Human rhythm first** — sleep cutoffs, daily budgets, and rest days are hard constraints; learning tools should reduce friction, not stack guilt-driven debt.
-4. **Strict privacy separation** — public repositories hold only reusable engines and synthetic examples; personal study vaults stay strictly private.
+![Circle centered at O with an external point P and tangent PD. OP is 10.](assets/tangent.svg)
 
----
+<details>
+<summary><strong>What would you draw? Open after you’ve tried.</strong></summary>
 
-## 中文简介
+I’d draw OD. A radius is perpendicular to the tangent where they meet, so ODP is a right triangle. That gives **PD = √(10² − 6²) = 8**.
 
-**Junxi Lab** 专注于开源 AI 学习工具、Agent 技能体系与以真实掌握证据为核心的学习工作流。
+Now close the answer. If the radius were 5 and OP were 13, could you solve it on a blank page?
 
-我们的代表项目 [**`study-stack`**](https://github.com/junxi-lab/study-stack) 致力于解决 AI 辅导中最大的误区——“听得越顺畅，越容易产生假懂”：通过 **3 分钟微探针、首断步三路分流、带先猜门禁与边界破坏实验的离线交互微课、0–5 级双轨实证销号**，以及**零依赖确定性校验工具链**，帮助独立自学者与亲子伴学家庭把 AI 变成真正可靠的学习操作系统。
+</details>
 
-- 欢迎试用、提 Issue 或贡献新学科包（[贡献剧本](https://github.com/junxi-lab/study-stack/blob/main/skills/study-mode/playbooks/author-subject-pack.md)）。
+[Get StudyStack](https://github.com/junxi-lab/study-stack) · [Read the guide](https://github.com/junxi-lab/study-stack/tree/main/docs/guide) · [Download the sample lesson](https://github.com/junxi-lab/study-stack/raw/refs/heads/main/examples/demo-lecture-right-triangle-circles.html) and open it in a browser.
+
+## What I’m testing
+
+These are tools I use myself. I plan to share them here when they’re ready.
+
+- **Physics lab** — What can I test at my desk when I don’t have the equipment?
+- **Chemistry lab** — Can I predict what I’ll see before I run a virtual experiment?
+- **IELTS tutor** — How can I get more speaking practice between lessons?
+
+## Apps I helped build
+
+These are three apps I’ve worked on with a team. Select a screenshot to see it full size.
+
+| [InkBrook](https://apps.apple.com/app/id6784915708) | [峻领读书](https://apps.apple.com/app/id6791195828) | 溪语背单词 <br> Not yet on the App Store |
+| :--- | :--- | :--- |
+| See which cards are due and start a review. | Pick a book and start a conversation about it. | Review words that are due or practice at your own pace. |
+| [<img src="assets/inkbrook-en.png" alt="InkBrook daily review and focus dashboard" width="250">](assets/inkbrook-en.png) | [<img src="assets/reading-shelf.png" alt="Reading shelf and conversation starter" width="250">](assets/reading-shelf.png) | [<img src="assets/vocab-home.png" alt="Daily vocabulary plan and practice" width="250">](assets/vocab-home.png) |
+
+## My journey
+
+- **Dec 20, 2026** · [Why I started Junxi Lab](https://x.com/Junxi_lab/status/2134583974383038507). I’m 14, and I don’t think I have to wait until I graduate to start.
+- **Dec 16, 2026** · [StudyStack v0.2.6](https://github.com/junxi-lab/study-stack/blob/main/CHANGELOG.md). A tiny change in how a date was written made whole days of practice disappear from the dashboard. This release fixed the count.
+
+**What would you like to practice if you had the tools?** [Tell me on X](https://x.com/Junxi_lab) · [Share a StudyStack issue](https://github.com/junxi-lab/study-stack/issues) · [Visit our team’s website](https://junjingxiyu.cn)
